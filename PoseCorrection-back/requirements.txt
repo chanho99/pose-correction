@@ -56,6 +56,7 @@ six==1.17.0
 sounddevice==0.5.1
 stack-data==0.6.3
 threadpoolctl==3.6.0
+torch==2.14.1
 tornado==6.4.2
 traitlets==5.14.3
 typing_extensions==4.12.2
