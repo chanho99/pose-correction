@@ -6,7 +6,7 @@
 - 개발 기간 : 2024.09 - 2025.11
 - 개발 인원 : 3명
 - 담당 역할
-  - React와 TypeScript을 활용한 사용자 인터페이스 구현
+  - React와 TypeScript를 활용한 사용자 인터페이스 구현
   - React 프론트엔드와 Flask 백엔드 간 API 연동
   - Electron을 활용한 데스크톱 애플리케이션 구현
   - Flask 기반 회원가입 및 로그인 기능 구현
@@ -76,6 +76,7 @@
 
 ## 📊 Results
 - 실시간 자세 분석 및 교정 피드백 제공
+- 시계열 데이터 기반 RNN 자세 분류 모델 구현
 - 자세 분류 모델 **F1-score 90% 이상** 달성
 - 사용자별 자세 기록 및 통계 시각화 제공
 - 맞춤형 스트레칭 추천 기능 제공
@@ -85,7 +86,7 @@
 
 - Windows PowerShell 환경 기준
 - Backend와 Frontend 각각 실행
-- Backend가 실행 후 Frontend 실행
+- Backend 실행 후 Frontend 실행
 
 ### Prerequisites
 - Python
