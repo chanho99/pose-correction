@@ -45,7 +45,7 @@
 
 ## ✨ Features
 ### 실시간 자세 분석
-<img src="./images/main.png" width="90%" alt="실시간 자세 분석 화면" style="border: 1px solid grey;" />
+<img src="./images/main.png" width="90%" alt="실시간 자세 분석 화면" border="1" />
 <br>
 
 ### 회원가입 및 로그인
