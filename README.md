@@ -3,10 +3,10 @@
 <br>
 
 ## 📅 Project Information
-- 개발 기간 : 24.09 - 25.11
+- 개발 기간 : 2024.09 - 2025.11
 - 개발 인원 : 3명
 - 담당 역할
-  - React와 TypeScript 기반 사용자 인터페이스 구현
+  - React와 TypeScript을 활용한 사용자 인터페이스 구현
   - React 프론트엔드와 Flask 백엔드 간 API 연동
   - Electron을 활용한 데스크톱 애플리케이션 구현
   - Flask 기반 회원가입 및 로그인 기능 구현
@@ -36,7 +36,7 @@
 </div>
 <br><br>
 
-## ⚒️Tools
+## ⚒️ Tools
 <div>
   <img alt="Static Badge" src="https://img.shields.io/badge/GitHub-%23181717?style=flat-square&logo=GitHub&logoColor=white">
   <img alt="Static Badge" src="https://img.shields.io/badge/VSCode-007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white">
@@ -44,34 +44,34 @@
 <br><br>
 
 ## ✨ Features
-### 실시간 자세 분석 및 피드백
-<img src="./images/main.png" width="80%" style="border: 1px solid gray;" />
+### 실시간 자세 분석
+<img src="./images/main.png" width="90%" alt="실시간 자세 분석 화면" />
 <br>
 
 ### 회원가입 및 로그인
 <div>
-  <img src="./images/login.png" width="40%" style="border: 1px solid gray;" />
-  <img src="./images/sign-up.png" width="40%" style="border: 1px solid gray;" />
+  <img src="./images/login.png" width="45%" alt="로그인 화면" />
+  <img src="./images/sign-up.png" width="45%" alt="회원 가입 화면" />
 </div>
 <br>
 
 ### 초기 자세 설정
-<img src="./images/setting.png" width="80%" />
+<img src="./images/setting.png" width="90%" alt="초기 자세 설정 화면" />
 <br>
 
 ### 실시간 알림
-<img src="./images/notification.png" width="80%" />
+<img src="./images/notification.png" width="90%" alt="실시간 알림 화면" />
 <br>
 
 ### 자세 기록 및 통계
 <div>
-  <img src="./images/stats.png" width="40%" />
-  <img src="./images/stats2.png" width="40%" />
+  <img src="./images/stats.png" width="45%" alt="자세 기록 및 통계 화면 1" />
+  <img src="./images/stats2.png" width="45%" alt="자세 기록 및 통계 화면 2" />
 </div>
 <br>
 
 ### 맞춤형 스트레칭 추천
-<img src="./images/stretching.png" width="80%" />
+<img src="./images/stretching.png" width="90%" alt="맞춤형 스트레칭 추천 화면" />
 <br><br>
 
 ## 📊 Results
@@ -79,14 +79,17 @@
 - 자세 분류 모델 **F1-score 90% 이상** 달성
 - 사용자별 자세 기록 및 통계 시각화 제공
 - 맞춤형 스트레칭 추천 기능 제공
-- 데스크톱 애플리케이션 완성
 <br><br>
 
 ## 🚀 Getting Started
 
-✅ Powershell 환경에서 실행<br>
-✅ Backend와 Frontend 각각 실행<br>
-✅ Backend가 실행 중인 상태에서 Frontend 실행<br>
+- Windows PowerShell 환경 기준
+- Backend와 Frontend 각각 실행
+- Backend가 실행 후 Frontend 실행
+
+### Prerequisites
+- Python
+- Node.js 및 npm
 
 ### Backend
 가상환경 생성
