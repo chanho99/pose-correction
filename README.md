@@ -7,9 +7,9 @@
 - 개발 인원 : 3명
 - 담당 역할
   - React와 TypeScript 기반 사용자 인터페이스 구현
-  - React 프론트엔드와 Python 백엔드 연동
+  - React 프론트엔드와 Flask 백엔드 간 API 연동
   - Electron을 활용한 데스크톱 애플리케이션 구현
-  - Python 기반 회원가입 및 로그인 기능 구현
+  - Flask 기반 회원가입 및 로그인 기능 구현
 <br>
 
 ## 🛠️ Tech Stack
@@ -44,9 +44,75 @@
 <br><br>
 
 ## ✨ Features
+### 실시간 자세 분석 및 피드백
+<img src="./images/main.png" width="80%" style="border: 1px solid gray;" />
+<br>
+
+### 회원가입 및 로그인
+<div>
+  <img src="./images/login.png" width="40%" style="border: 1px solid gray;" />
+  <img src="./images/sign-up.png" width="40%" style="border: 1px solid gray;" />
+</div>
+<br>
+
+### 초기 자세 설정
+<img src="./images/setting.png" width="80%" />
+<br>
+
+### 실시간 알림
+<img src="./images/notification.png" width="80%" />
+<br>
+
+### 자세 기록 및 통계
+<div>
+  <img src="./images/stats.png" width="40%" />
+  <img src="./images/stats2.png" width="40%" />
+</div>
+<br>
+
+### 맞춤형 스트레칭 추천
+<img src="./images/stretching.png" width="80%" />
 <br><br>
 
 ## 📊 Results
+- 실시간 자세 분석 및 교정 피드백 제공
+- 자세 분류 모델 **F1-score 90% 이상** 달성
+- 사용자별 자세 기록 및 통계 시각화 제공
+- 맞춤형 스트레칭 추천 기능 제공
+- 데스크톱 애플리케이션 완성
 <br><br>
 
 ## 🚀 Getting Started
+
+✅ Powershell 환경에서 실행<br>
+✅ Backend와 Frontend 각각 실행<br>
+✅ Backend가 실행 중인 상태에서 Frontend 실행<br>
+
+### Backend
+가상환경 생성
+```powershell
+cd PoseCorrection-back
+python -m venv .venv
+```
+<br>
+
+가상환경 활성화
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+<br>
+
+패키지 설치 및 Backend 실행
+```powershell
+pip install -r requirements.txt
+cd code
+python -m server.predictor
+```
+
+### Frontend
+Electron 애플리케이션 실행
+```powershell
+cd PoseCorrection-front
+npm install
+npm run dev
+```
