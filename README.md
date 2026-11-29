@@ -45,33 +45,33 @@
 
 ## ✨ Features
 ### 실시간 자세 분석
-<img src="./images/main.png" width="90%" alt="실시간 자세 분석 화면" border="1" />
+<img src="./images/main.png" width="90%" alt="실시간 자세 분석 화면" />
 <br>
 
 ### 회원가입 및 로그인
 <div>
-  <img src="./images/login.png" width="45%" alt="로그인 화면" style="border: 1px solid #D1D1D1;" />
-  <img src="./images/sign-up.png" width="45%" alt="회원 가입 화면" style="border: 1px solid #D1D1D1;" />
+  <img src="./images/login.png" width="45%" alt="로그인 화면" />
+  <img src="./images/sign-up.png" width="45%" alt="회원 가입 화면" />
 </div>
 <br>
 
 ### 초기 자세 설정
-<img src="./images/setting.png" width="90%" alt="초기 자세 설정 화면" style="border: 1px solid #D1D1D1;" />
+<img src="./images/setting.png" width="90%" alt="초기 자세 설정 화면" />
 <br>
 
 ### 실시간 알림
-<img src="./images/notification.png" width="90%" alt="실시간 알림 화면" style="border: 1px solid #D1D1D1;" />
+<img src="./images/notification.png" width="90%" alt="실시간 알림 화면" />
 <br>
 
 ### 자세 기록 및 통계
 <div>
-  <img src="./images/stats.png" width="45%" alt="자세 기록 및 통계 화면 1" style="border: 1px solid #D1D1D1;" />
-  <img src="./images/stats2.png" width="45%" alt="자세 기록 및 통계 화면 2" style="border: 1px solid #D1D1D1;" />
+  <img src="./images/stats.png" width="45%" alt="자세 기록 및 통계 화면 1" />
+  <img src="./images/stats2.png" width="45%" alt="자세 기록 및 통계 화면 2" />
 </div>
 <br>
 
 ### 맞춤형 스트레칭 추천
-<img src="./images/stretching.png" width="90%" alt="맞춤형 스트레칭 추천 화면" style="border: 1px solid #D1D1D1;" />
+<img src="./images/stretching.png" width="90%" alt="맞춤형 스트레칭 추천 화면" />
 <br><br>
 
 ## 📊 Results
