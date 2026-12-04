@@ -1,4 +1,4 @@
-# Posture Care
+# PostureCare
 > 컴퓨터 사용자를 위한 인공지능 기반 웹캠 자세 교정 프로그램
 <br>
 
